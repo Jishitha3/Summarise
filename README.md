@@ -2,6 +2,9 @@
 
 A powerful web application built with Streamlit that transcribes meeting audio files using **LOCAL** OpenAI Whisper (completely FREE) and generates intelligent summaries with action items using Google Gemini.
 
+## Video link 
+- https://drive.google.com/file/d/145018fjHNhA9lGJvUB6HIds7xLK71Qul/view?usp=sharing
+
 ## 🎯 Features
 
 - **🎤 Audio Transcription**: High-accuracy transcription using **LOCAL** OpenAI Whisper (100% FREE)
